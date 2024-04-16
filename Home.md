@@ -43,34 +43,34 @@ Los lenguajes orientados a objetos dan soporte a la Programación Orientada a Ob
 * Polimorfismo: En situaciones donde necesitas que distintos objetos puedan ser tratados de manera uniforme a través de una interfaz común. Por ejemplo, en un sistema de formas geométricas, puedes tener una clase base "Forma" con un método "calcularÁrea()", y luego diferentes clases derivadas como "Círculo", "Rectángulo", "Triángulo", etc., que implementan este método de acuerdo con su propia lógica. De esta manera, puedes llamar al método "calcularÁrea()" en cualquier instancia de una forma geométrica sin preocuparte por el tipo específico de forma que sea.
 
 
+# Problema: Sistema de gestión de biblioteca de UTPL.
 
-Imaginemos un sistema de gestión de una biblioteca en el cual podemos aplicar los conceptos de la Programación Orientada a Objetos (POO) de la siguiente manera:
+### *Clases y Objetos:*
+   - Clase Libro: Tiene los atributos como título, autor, ISBN, género y métodos para obtener información sobre el libro.
+   - Clase Usuario:Son los usuarios de la biblioteca con atributos como nombre, número de identificación, historial de libros prestados y métodos como "realizar Prestamo"o "devolver Libro".
 
-# Problema: Sistema de gestión de biblioteca
-
-### Clases y Objetos:
-  *   Clase Libro: Contendrá los atributos como título, autor, ISBN, género, etc., y métodos para obtener información sobre el libro, como obtenerAutor(), obtenerGenero(), etc.
-*    Clase Usuario: Representará a los usuarios de la biblioteca con atributos como nombre, número de identificación, historial de préstamos, etc., y métodos como realizarPrestamo(Libro libro) o devolverLibro(Libro libro).
-
-###  *Encapsulamiento:*
+### *Abstracción:*
+- Los materiales como el título, autor, fecha de publicación y disponibilidad 
+- El usuario se centrará en las acciones esenciales que un usuario puede realizar, como buscar, prestar, devolver, etc. No se preocupará por los detalles específicos de si es un libro físico o digital
+### *Encapsulamiento:*
    - Los detalles internos de la implementación de las clases Libro y Usuario estarán ocultos para el exterior. Por ejemplo, los detalles de cómo se almacenan los libros en la biblioteca o cómo se registra el historial de préstamos estarán encapsulados dentro de las clases respectivas.
 
-###  *Herencia:*
-   - Podemos tener una clase base MaterialBibliografico de la cual Libro herede sus propiedades básicas como título, autor, etc. Además, podríamos tener subclases como LibroFisico y LibroDigital que hereden de Libro pero agreguen funcionalidades específicas para libros físicos y digitales respectivamente.
+### *Herencia:*
+   - Podemos tener una clase base MaterialBibliografico de la cual Libro herede sus propiedades básicas como título, autor. Además, podríamos tener subclases como Libro Fisico y Libro Digital que hereden de Libro pero agreguen funcionalidades específicas para libros físicos y digitales respectivamente.
 
-###  *Polimorfismo:*
-   - Podemos tener un método prestarMaterial(MaterialBibliografico material) en la clase Biblioteca, que acepta cualquier tipo de material bibliográfico (ya sea un libro físico o digital) y gestiona el proceso de préstamo de manera adecuada según el tipo de material.
+### *Polimorfismo:*
+   - Podemos tener un método "prestar Material" en la clase Biblioteca, que acepta cualquier tipo de material bibliográfico (sea un libro físico o digital) y gestiona el proceso de préstamo de manera adecuada según el tipo de material.
 
-## *Solución:*
+### *Solución:*
+Supongamos que un usuario quiere realizar un préstamo de un libro de la biblioteca de la UTPL. Utilizando los conceptos de POO, se realizaría el siguiente proceso:
 
-Supongamos que un usuario quiere realizar un préstamo de un libro de la biblioteca. Utilizando los conceptos de POO, podríamos implementar un flujo de trabajo similar al siguiente:
+1. El usuario accede al sistema de gestión de la biblioteca de la UTPL y busca el libro que desea prestar.
+2. El sistema recupera la información del libro desde la base de datos y crea un objeto de la clase Libro.
+3. El usuario realiza la acción de préstamo seleccionando el libro.
+4. El sistema verifica si el libro está disponible para préstamo.
+   * Si es un libro físico, verifica si hay copias disponibles en el inventario de la UTPL.
+   * Si es un libro digital, verifica si está disponible para descarga.
+5. El sistema actualiza el estado del libro (por ejemplo, marcándolo como prestado) y registra la transacción en el historial de préstamos del usuario.
+6. Se notifica al usuario que el préstamo se ha realizado con éxito y se proporciona la información necesaria, como la fecha de devolución.
 
-1.  El usuario accede al sistema de gestión de la biblioteca y busca el libro que desea prestar.
-1.  El sistema recupera la información del libro desde la base de datos y crea un objeto de la clase Libro.
-1. El usuario realiza la acción de préstamo seleccionando el libro.
-1. El sistema verifica si el libro está disponible para préstamo
-   * Si es un libro físico, verifica si hay copias disponibles en el inventario.
-   *  Si es un libro digital, verifica si está disponible para descarga.
-1. El sistema actualiza el estado del libro (por ejemplo, marcándolo como prestado) y registra la transacción en el historial de préstamos del usuario.
-1.  Se notifica al usuario que el préstamo se ha realizado con éxito y se proporciona la información necesaria, como la fecha de devolución.
 
