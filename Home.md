@@ -46,8 +46,8 @@ Los lenguajes orientados a objetos dan soporte a la Programación Orientada a Ob
 # Problema: Sistema de gestión de biblioteca de UTPL.
 
 ### *Clases y Objetos:*
-   - Clase Libro: Tiene los atributos como título, autor, ISBN, género y métodos para obtener información sobre el libro.
-   - Clase Usuario:Son los usuarios de la biblioteca con atributos como nombre, número de identificación, historial de libros prestados y métodos como "realizar Prestamo"o "devolver Libro".
+   - Clase Libro: Tiene los atributos como título, autor, género y métodos para obtener información sobre el libro.
+   - Clase Usuario: Son los usuarios de la biblioteca con atributos como nombre, número de identificación, historial de libros prestados y métodos como "realizar Prestamo"o "devolver Libro".
 
 ### *Abstracción:*
 - Los materiales como el título, autor, fecha de publicación y disponibilidad 
@@ -56,7 +56,7 @@ Los lenguajes orientados a objetos dan soporte a la Programación Orientada a Ob
    - Los detalles internos de la implementación de las clases Libro y Usuario estarán ocultos para el exterior. Por ejemplo, los detalles de cómo se almacenan los libros en la biblioteca o cómo se registra el historial de préstamos estarán encapsulados dentro de las clases respectivas.
 
 ### *Herencia:*
-   - Podemos tener una clase base MaterialBibliografico de la cual Libro herede sus propiedades básicas como título, autor. Además, podríamos tener subclases como Libro Fisico y Libro Digital que hereden de Libro pero agreguen funcionalidades específicas para libros físicos y digitales respectivamente.
+   - Podemos tener una clase base "Material Bibliográfico" de la cual Libro herede sus propiedades básicas como título, autor. Además, podríamos tener subclases como "Libro Físico" y "Libro Digital" que hereden de Libro pero agreguen funcionalidades específicas para libros físicos y digitales respectivamente.
 
 ### *Polimorfismo:*
    - Podemos tener un método "prestar Material" en la clase Biblioteca, que acepta cualquier tipo de material bibliográfico (sea un libro físico o digital) y gestiona el proceso de préstamo de manera adecuada según el tipo de material.
